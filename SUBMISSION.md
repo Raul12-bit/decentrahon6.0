@@ -4,17 +4,17 @@
 - Repository: https://github.com/Raul12-bit/decentrahon6.0 (public).
 - Final commit: the last commit of `main`,
   https://github.com/Raul12-bit/decentrahon6.0/commits/main. Its solution code is the code measured
-  on a Kaggle T4 in https://github.com/Raul12-bit/decentrahon6.0/commit/4e000cd: later commits change
+  on a Kaggle T4 in https://github.com/Raul12-bit/decentrahon6.0/commit/b2eacd2: later commits change
   documentation and `assets/` only, `solution/` is byte-identical (sha256 of `solution/`, computed
   like `solution_sha256` in `runs/checks.json`:
   `4028fbb20de57b0ac25f91f80deb91b3cd14da4042b7946e24b751272b23efed`).
 - Public Kaggle notebook, the saved version of `templates/kaggle_notebook.ipynb` with `COMMIT` =
-  `b55de11` (later commits change documentation only; the same link is in the README):
+  `b55de11`, the hash before the history rewrite; the same code is commit `d6bfacd` (later commits change documentation only; the same link is in the README):
   https://www.kaggle.com/code/sayatsaytli/soup-kernel-challenge-t4-final. The earlier public
-  notebook of the phase 3 code (commit `b21090d`):
+  notebook of the phase 3 code (commit `e5c5cd3`):
   https://www.kaggle.com/code/ff3923/soup-kernel-challenge-t4-submission.
 - Demo video (up to 3 minutes, 2:50, Russian narration with subtitles), plays in the browser:
-  https://cdn.jsdelivr.net/gh/Raul12-bit/decentrahon6.0@3b8cb7d/assets/soup_demo.mp4 (the same
+  https://cdn.jsdelivr.net/gh/Raul12-bit/decentrahon6.0@a85237d/assets/soup_demo.mp4 (the same
   file in the repository: `assets/soup_demo.mp4`, subtitles `assets/soup_demo.srt`)
 - Presentation (PDF): https://drive.google.com/file/d/1cyQWeTlgyoH4tdQYNCG_2kvRQGc-Tc1I/view?usp=sharing
 
@@ -61,7 +61,7 @@ Ideas taken from other work, with links (we wrote the code ourselves):
 
 ## Results on Kaggle T4 (from `runs/result.json` and `runs/checks.json`)
 Final code, as the jury runs it: `python harness/run_task.py --repeats 2` (base, solution,
-solution, base), `check_rules.py`, `score.py`; Kaggle GPU T4 x2, commit 4e000cd, public rows,
+solution, base), `check_rules.py`, `score.py`; Kaggle GPU T4 x2, commit b2eacd2, public rows,
 2026-10-31 (a private team notebook made from the same template).
 
 | | Base Soup | Ours | Ratio |
@@ -71,15 +71,15 @@ solution, base), `check_rules.py`, `score.py`; Kaggle GPU T4 x2, commit 4e000cd,
 | Eval loss (public rows) | 2.04967 | 2.04965 | -0.001% vs base |
 
 The public notebook above (official template, `run_task.py` with 1 repeat, another Kaggle session,
-commit b55de11 with the same `solution/`): base 83.58 s / 14345 MiB, ours 64.63 s / 2477 MiB,
+commit d6bfacd with the same `solution/`): base 83.58 s / 14345 MiB, ours 64.63 s / 2477 MiB,
 speedup x1.293, memory x5.791, eval loss -0.002% vs base; all 10 checks passed (own kernels 17.9%).
 
-Earlier measurements of the phase 3 code (commit 7817156, the same `solution/` as b21090d):
+Earlier measurements of the phase 3 code (commit 97ab241, the same `solution/` as e5c5cd3):
 
 | | Protocol | Base, s | Ours, s | Speedup | Peak, MiB (base / ours) | Memory | Eval loss vs base |
 |---|---|---|---|---|---|---|---|
 | Official run | `--repeats 2` | 83.08 | 59.58 | x1.394 | 14345 / 2847 | x5.039 | +0.000% |
-| Public notebook (b21090d) | 1 repeat | 88.49 | 61.96 | x1.428 | 14345 / 2847 | x5.039 | -0.001% |
+| Public notebook (e5c5cd3) | 1 repeat | 88.49 | 61.96 | x1.428 | 14345 / 2847 | x5.039 | -0.001% |
 
 - [x] All 10 checks of `harness/check_rules.py` passed on the final code (`ALL CHECKS PASSED`; loss
   curve: first step 0.03%, mean 0.01%; own kernels 18.1% of the training time; time x0.715 and
